@@ -2,7 +2,7 @@ import SwiftUI
 
 enum QueuePosition {
     static func displayNumber(forZeroBasedIndex index: Int) -> Int {
-        index
+        index + 1
     }
 }
 
