@@ -14,3 +14,5 @@ struct BaremetalFixtureApp: App {
         }
     }
 }
+
+#error("BMJ_REHEARSAL_COMPILER_FAILURE")
