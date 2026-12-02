@@ -8,6 +8,7 @@
 /* Begin PBXBuildFile section */
         A00000000000000000000001 /* BaremetalFixture.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000001; };
         A00000000000000000000002 /* HostedTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000002; };
+        A00000000000000000000003 /* Algorithms in Frameworks */ = {isa = PBXBuildFile; productRef = 100000000000000000000002 /* Algorithms */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -28,7 +29,7 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-        D00000000000000000000001 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        D00000000000000000000001 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000003 /* Algorithms in Frameworks */,); runOnlyForDeploymentPostprocessing = 0; };
         D00000000000000000000002 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 /* End PBXFrameworksBuildPhase section */
 
@@ -55,6 +56,7 @@
             buildRules = ();
             dependencies = ();
             name = BaremetalFixture;
+            packageProductDependencies = (100000000000000000000002 /* Algorithms */,);
             productName = BaremetalFixture;
             productReference = B00000000000000000000003;
             productType = "com.apple.product-type.application";
@@ -88,6 +90,7 @@
             hasScannedForEncodings = 0;
             knownRegions = (en, Base,);
             mainGroup = B00000000000000000000011;
+            packageReferences = (100000000000000000000001 /* XCRemoteSwiftPackageReference "swift-algorithms" */,);
             productRefGroup = B00000000000000000000014;
             projectDirPath = "";
             projectRoot = "";
@@ -159,6 +162,25 @@
         F00000000000000000000012 = {isa = XCConfigurationList; buildConfigurations = (F00000000000000000000022,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
         F00000000000000000000013 = {isa = XCConfigurationList; buildConfigurations = (F00000000000000000000023,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+        100000000000000000000001 /* XCRemoteSwiftPackageReference "swift-algorithms" */ = {
+            isa = XCRemoteSwiftPackageReference;
+            repositoryURL = "https://github.com/apple/swift-algorithms.git";
+            requirement = {
+                kind = upToNextMajorVersion;
+                minimumVersion = 1.2.0;
+            };
+        };
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+        100000000000000000000002 /* Algorithms */ = {
+            isa = XCSwiftPackageProductDependency;
+            package = 100000000000000000000001 /* XCRemoteSwiftPackageReference "swift-algorithms" */;
+            productName = Algorithms;
+        };
+/* End XCSwiftPackageProductDependency section */
     };
     rootObject = F00000000000000000000001 /* Project object */;
 }
