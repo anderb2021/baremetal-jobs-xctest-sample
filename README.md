@@ -20,7 +20,7 @@ Baremetal Jobs runs repositories you can push to, so start from your own copy.
 1. Fork this repository. Untick "Copy the `main` branch only" if you want the other branches too.
 2. In Claude, add the Baremetal Jobs connector (`https://jobs.baremetal.ch/mcp`) and sign in. In Claude Code: `claude mcp add --transport http baremetal-jobs https://jobs.baremetal.ch/mcp`.
 3. Ask Claude: "Run the tests on the main branch of github.com/YOUR-NAME/baremetal-jobs-xctest-sample with Baremetal Jobs."
-4. Approve access to the fork when Claude gives you the GitHub link. The first approval adds US$0.50 of starter credit, enough for this run.
+4. Approve access to the fork when Claude gives you the GitHub link. The first approval adds US$2.00 of starter credit, enough for this run and more.
 
 ## What comes back
 
