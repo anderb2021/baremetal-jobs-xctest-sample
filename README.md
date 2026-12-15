@@ -15,7 +15,16 @@ Each branch shows one kind of result.
 
 ## Try it
 
-Baremetal Jobs runs repositories you can push to, so start from your own copy.
+The quick way needs no fork and no GitHub approval.
+
+1. In Claude, add the Baremetal Jobs connector (`https://jobs.baremetal.ch/mcp`) and sign in. In Claude Code: `claude mcp add --transport http baremetal-jobs https://jobs.baremetal.ch/mcp`.
+2. Ask Claude: "Run the Baremetal Jobs sample project."
+
+That runs this repository's `main` project as it was on 12 December 2026 (commit `510e669`). It takes about two minutes, and your account's first run of it, at the default five-minute limit, is free. Later runs cost the normal price.
+
+## Try the other branches
+
+Apart from that sample run, Baremetal Jobs runs repositories you can push to, so start from your own copy.
 
 1. Fork this repository. Untick "Copy the `main` branch only" if you want the other branches too.
 2. In Claude, add the Baremetal Jobs connector (`https://jobs.baremetal.ch/mcp`) and sign in. In Claude Code: `claude mcp add --transport http baremetal-jobs https://jobs.baremetal.ch/mcp`.
@@ -42,13 +51,17 @@ From a run of `failing-tests` on 2 December 2026 (88.9 seconds, charged US$0.10)
 
 A passing run of `main` takes about 93 seconds and costs the same US$0.10. The `spm-dependency` branch took 98 seconds, including the package downloads.
 
+## Only check that it builds
+
+Ask Claude "Does this project build?" and it runs a compile check: the scheme is built for the iOS Simulator and no test is run, so a project needs no test target. On 15 December 2026 a compile check of `main` came back in 63 seconds (the build itself took 8) and cost US$0.05. A compile check of the commit that does not compile came back in 38 seconds with the compiler's error, and cost nothing.
+
 ## What is in the project
 
 - `App/BaremetalFixture.swift`: a one-screen SwiftUI app and the function under test.
 - `Tests/HostedTests.swift`: the XCTest cases.
 - `BaremetalFixture.xcodeproj`: the Xcode project, with the shared scheme `BaremetalFixture`.
 
-It meets what a run needs: an `.xcodeproj`, a shared scheme, tests that run on the iOS Simulator, and no signing identity or secrets.
+It meets what a run needs: an `.xcodeproj`, a shared scheme, tests that run on the iOS Simulator, and no signing identity or secrets. A compile check needs the same, without the tests.
 
 ## Links
 
