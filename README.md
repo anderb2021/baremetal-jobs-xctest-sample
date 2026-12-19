@@ -1,5 +1,17 @@
 # Baremetal Jobs XCTest sample
 
+## XCTest starter for coding agents
+
+Use main for the passing example. Compare the failing-tests branch and ask the agent to explain the assertion before proposing a fix.
+
+**With Xcode** open BaremetalFixture.xcodeproj, choose BaremetalFixture and an iOS Simulator, then press ⌘U.
+
+**Without Xcode** review the included [.mcp.json](.mcp.json) in Claude Code or [connect your client](https://github.com/anderb2021/baremetal-jobs-plugin/tree/main/integrations). Sign in through the browser. Approve only your chosen repository. Paste this first:
+
+> Check whether my pushed GitHub revision can run BaremetalFixture on Baremetal Jobs. Show the commit and spending cap. Stop before submitting a job.
+
+A five-minute run costs at most US$0.25 at US$0.05 per started minute. Forks use your balance. To try the [official sample](https://github.com/anderb2021/baremetal-jobs-xctest-sample) first, ask for the free sample only if available.
+
 A minimal iOS app with XCTest tests. It exists so you can try [Baremetal Jobs](https://baremetal.ch/jobs): Claude builds an Xcode project on a hosted Mac, runs its tests on an iOS Simulator, and returns the results to the conversation. No Mac is needed on your side.
 
 ## Branches
